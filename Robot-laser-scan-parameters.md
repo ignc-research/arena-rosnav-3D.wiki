@@ -1,4 +1,4 @@
-| Name  | Min Angle [_rad_]  | Max Angle [_rad_]] | Increment | Samples  | Range [_m_] |
+| Name  | Min Angle [_rad_]  | Max Angle [_rad_] | Increment | Samples  | Range [_m_] |
 | :--- | :---:|  :---: |:---: |:---: |:---: |
 | *turtlebot3-burger*       | 0                     | 6.28318977356         | 0.01745330492     | 360   | 3.5  |
 | *jackal*                  | -2.35619              | 2.35619               | 0.00654497222     | 720   | 30.0 |
